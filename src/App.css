@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #e8f0ff;
+  color: #333;
+}
+
+/* Layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #7da6ff;
+  padding: 15px 40px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.25s;
+}
+
+.nav-links a:hover {
+  background: #dce8ff;
+  color: #3c5ccf;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  margin: 30px auto;
+  width: 85%;
+  max-width: 900px;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: #3c5ccf;
+  font-size: 28px;
+}
+
+p {
+  font-size: 16px;
+  margin-top: 5px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Footer */
+.footer {
+  background: #7da6ff;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  margin-top: auto;
+}
